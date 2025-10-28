@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FloraGreen Garden | Tanaman Hias Segar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f8f9f7;
+      color: #333;
+      padding-top: 70px;
+    }
+
+    h2.section-title {
+      font-weight: 700;
+      color: #2e7d32;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    
+    .navbar {
+      background-color: #2e7d32 !important;
+    }
+
+    .navbar-brand {
+      font-weight: 600;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #c8e6c9 !important;
+    }
+
+    
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #f1f1f1;
+    }
+
+    
+    .card {
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      color: #2e7d32;
+      font-weight: 600;
+    }
+
+    
+    .accordion-button {
+      color: #2e7d32;
+      font-weight: 500;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #c8e6c9;
+      color: #2e7d32;
+    }
+
+    
+    form label {
+      font-weight: 500;
+    }
+
+    .btn-success {
+      background-color: #388e3c;
+      border: none;
+    }
+
+    .btn-success:hover {
+      background-color: #2e7d32;
+    }
+
+    
+    footer {
+      background-color: #2e7d32;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    
+    .whatsapp-float {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      width: 50px;
+      height: 50px;
+      background-color: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+      z-index: 999;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background-color: #20b558;
+    }
+
+    .whatsapp-float img {
+      width: 28px;
+      height: 28px;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#home">🌿 FloraGreen Garden</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#home" class="nav-link active">Beranda</a></li>
+          <li class="nav-item"><a href="#produk" class="nav-link">Produk</a></li>
+          <li class="nav-item"><a href="#tips" class="nav-link">Tips</a></li>
+          <li class="nav-item"><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section id="home" class="hero">
+    <div class="hero-content container text-white">
+      <h1>Hadirkan Kehijauan di Rumahmu 🌱</h1>
+      <p class="lead mt-3">Tanaman hias segar dan tips perawatan terbaik hanya di FloraGreen Garden</p>
+      <a href="#produk" class="btn btn-success mt-3">Lihat Koleksi</a>
+    </div>
+  </section>
+
+  
+  <section class="py-5 text-center container">
+    <h2 class="section-title">Tentang Kami</h2>
+    <p class="lead">FloraGreen Garden adalah UMKM lokal yang menyediakan berbagai tanaman hias segar untuk memperindah rumah, kantor, maupun taman Anda. Kami juga memberikan edukasi tentang cara merawat tanaman agar tumbuh subur dan tahan lama.</p>
+  </section>
+
+  
+  <section id="produk" class="container py-5">
+    <h2 class="section-title">Koleksi Tanaman Kami</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/foto1.jpg" class="card-img-top" alt="Monstera">
+          <div class="card-body text-center">
+            <h5 class="card-title">Monstera</h5>
+            <p>Rp75.000</p>
+            <button class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalMonstera">Detail</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/foto2.jpg" class="card-img-top" alt="Aglaonema">
+          <div class="card-body text-center">
+            <h5 class="card-title">Aglaonema</h5>
+            <p>Rp60.000</p>
+            <button class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalAglaonema">Detail</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/foto3.jpg" class="card-img-top" alt="Sansevieria">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sansevieria</h5>
+            <p>Rp55.000</p>
+            <button class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalSansevieria">Detail</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="modal fade" id="modalMonstera" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Monstera</h5></div>
+        <div class="modal-body">
+          Tanaman hias dengan daun besar dan berlubang unik, cocok untuk ruangan terang dan lembap.
+        </div>
+        <div class="modal-footer">
+          <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Monstera" target="_blank" class="btn btn-success">Pesan Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="modal fade" id="modalAglaonema" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Aglaonema</h5></div>
+        <div class="modal-body">
+          Aglaonema dikenal sebagai “Sri Rejeki” dengan daun berwarna hijau berpadu merah muda yang indah. Cocok untuk ruangan minim cahaya dan mudah dirawat.
+        </div>
+        <div class="modal-footer">
+          <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Aglaonema" target="_blank" class="btn btn-success">Pesan Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="modal fade" id="modalSansevieria" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Sansevieria</h5></div>
+        <div class="modal-body">
+          Tanaman yang terkenal tahan lama dan mampu menyaring udara. Ideal untuk dalam ruangan dan tidak membutuhkan banyak air.
+        </div>
+        <div class="modal-footer">
+          <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20pesan%20Sansevieria" target="_blank" class="btn btn-success">Pesan Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <section id="tips" class="container py-5">
+    <h2 class="section-title">Tips Merawat Tanaman Hias</h2>
+    <div class="accordion" id="tipsAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#tip1">1. Siram Secukupnya</button>
+        </h2>
+        <div id="tip1" class="accordion-collapse collapse show" data-bs-parent="#tipsAccordion">
+          <div class="accordion-body">
+            Hindari menyiram terlalu sering. Pastikan tanah sudah kering sebelum disiram kembali.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#tip2">2. Gunakan Pot dengan Drainase</button>
+        </h2>
+        <div id="tip2" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+          <div class="accordion-body">
+            Lubang drainase membantu mencegah air menggenang di akar tanaman.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="kontak" class="container py-5">
+    <h2 class="section-title">Kontak Pemesanan</h2>
+    <form id="orderForm" class="col-md-6 mx-auto">
+      <div class="mb-3">
+        <label>Nama</label>
+        <input type="text" class="form-control" id="nama" required>
+      </div>
+      <div class="mb-3">
+        <label>Email</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label>Nomor Telepon</label>
+        <input type="tel" class="form-control" id="telepon" required>
+      </div>
+      <div class="mb-3">
+        <label>Pesan / Jenis Tanaman</label>
+        <textarea class="form-control" id="pesan" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success w-100">Kirim via WhatsApp</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <small>&copy; 2025 FloraGreen Garden | Kelompok 3 Adem Ayem</small>
+  </footer>
+
+  
+  <a href="https://wa.me/6281234567890?text=Halo%20FloraGreen%20Garden!" target="_blank" class="whatsapp-float">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WA">
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    document.getElementById("orderForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      let nama = document.getElementById("nama").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let telepon = document.getElementById("telepon").value.trim();
+      let pesan = document.getElementById("pesan").value.trim();
+
+      if(!nama || !email || !telepon || !pesan){
+        alert("Semua kolom wajib diisi!");
+        return;
+      }
+
+      let url = `https://wa.me/6281234567890?text=Halo%20FloraGreen%20Garden,%20saya%20${nama}%20(${telepon})%20ingin%20pesan:%20${pesan}`;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
